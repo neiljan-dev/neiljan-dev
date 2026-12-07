@@ -60,6 +60,8 @@
 </div>
 
 <div align="center">
+  <a href="https://github.com/neiljan-dev/Push-Pop-Plate"><img src="./assets/card-push-pop-plate.svg" alt="Push-Pop-Plate — 2D puzzle-based cooking game integrating Abstract Data Types (GDScript)" width="100%" /></a>
+  <br />
   <a href="https://github.com/neiljan-dev/mlbb-overlay-controller"><img src="./assets/card-mlbb.svg" alt="mlbb-overlay-controller — esports broadcast production suite for OBS Studio (C#)" width="100%" /></a>
   <br />
   <a href="https://github.com/neiljan-dev/neiljan-dev-portfolio"><img src="./assets/card-portfolio.svg" alt="neiljan-dev-portfolio — personal portfolio website" width="100%" /></a>
