@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-label="NEILJAN DEV Footer">
   <defs>
+    <style>
+      @keyframes footPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .foot-glow { animation: footPulse 3.2s ease-in-out infinite; }
+    </style>
     <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0c0c0c"/>
       <stop offset="50%" stop-color="#151515"/>
@@ -12,10 +19,10 @@
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="896" height="68" rx="10" fill="url(#footBg)" stroke="#d6d6d6" stroke-opacity="0.25" stroke-width="1.5"/>
-  <rect x="220" y="2" width="460" height="2.5" fill="url(#footGreen)"/>
-  <circle cx="24" cy="36" r="3.5" fill="#d6d6d6"/>
-  <circle cx="876" cy="36" r="3.5" fill="#d6d6d6"/>
-  <text x="450" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#a8d91a">
+  <rect class="foot-glow" x="220" y="2" width="460" height="2.5" fill="url(#footGreen)"/>
+  <circle class="foot-glow" cx="24" cy="36" r="3.5" fill="#a8d91a"/>
+  <circle class="foot-glow" cx="876" cy="36" r="3.5" fill="#a8d91a"/>
+  <text class="foot-glow" x="450" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#a8d91a">
     "ALL HOPE LIES IN DOOM."
   </text>
   <text x="450" y="54" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" letter-spacing="2.5" fill="#d6d6d6" opacity="0.8">

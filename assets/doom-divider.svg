@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Armor Divider">
   <defs>
+    <style>
+      @keyframes corePulse {
+        0%, 100% { transform: scale(0.92); opacity: 0.78; }
+        50% { transform: scale(1.08); opacity: 1; }
+      }
+      @keyframes nodeBlink {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
+      }
+      .core-diamond { transform-origin: 450px 12px; animation: corePulse 2.8s ease-in-out infinite; }
+      .side-node { animation: nodeBlink 2.8s ease-in-out infinite; }
+    </style>
     <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0c0c0c" stop-opacity="0"/>
       <stop offset="20%" stop-color="#d6d6d6" stop-opacity="0.45"/>
@@ -9,8 +21,10 @@
     </linearGradient>
   </defs>
   <line x1="20" y1="12" x2="880" y2="12" stroke="url(#divLine)" stroke-width="2"/>
-  <polygon points="450,4 462,12 450,20 438,12" fill="#0c0c0c" stroke="#a8d91a" stroke-width="2"/>
-  <circle cx="450" cy="12" r="2.8" fill="#a8d91a"/>
-  <circle cx="416" cy="12" r="2.2" fill="#d6d6d6" opacity="0.7"/>
-  <circle cx="484" cy="12" r="2.2" fill="#d6d6d6" opacity="0.7"/>
+  <g class="core-diamond">
+    <polygon points="450,4 462,12 450,20 438,12" fill="#0c0c0c" stroke="#a8d91a" stroke-width="2"/>
+    <circle cx="450" cy="12" r="2.8" fill="#a8d91a"/>
+  </g>
+  <circle class="side-node" cx="416" cy="12" r="2.2" fill="#d6d6d6"/>
+  <circle class="side-node" cx="484" cy="12" r="2.2" fill="#d6d6d6"/>
 </svg>
