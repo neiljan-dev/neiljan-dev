@@ -137,8 +137,6 @@
 
     <!-- Fluffy White Cat Chest & Belly -->
     <ellipse cx="180" cy="252" rx="54" ry="82" fill="url(#whiteFur)"/>
-    <path d="M 134 218 C 132 276, 144 330, 180 334 C 216 330, 228 276, 226 218"
-          fill="url(#whiteFur)"/>
 
     <!-- Cute Little White Paws -->
     <ellipse cx="154" cy="336" rx="18" ry="11" fill="#efeae2" stroke="#c9bfb0" stroke-width="1.2"/>

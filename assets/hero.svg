@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 548" width="900" height="548" role="img" aria-label="NEILJAN DEV - cat mascot wearing a Doctor Doom hooded green cloak">
+  <title>NEILJAN DEV</title>
+  <defs>
+    <style>
+      @keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-330px); opacity: 0; } }
+      @keyframes scan { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .5; } 90% { opacity: .5; } 100% { transform: translateY(540px); opacity: 0; } }
+      @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      @keyframes sheen { 0% { transform: translateX(-300px); opacity: 0; } 20% { opacity: .12; } 50% { opacity: .12; } 70% { opacity: 0; } 100% { transform: translateX(1100px); opacity: 0; } }
+      .pt { animation-name: rise; animation-timing-function: linear; animation-iteration-count: infinite; }
+      .scanline { animation: scan 7s linear infinite; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .sheenbar { animation: sheen 8s ease-in-out infinite; }
+    </style>
+    <linearGradient id="hBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0c0c"/><stop offset=".5" stop-color="#151515"/><stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="hSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/><stop offset=".45" stop-color="#d6d6d6"/><stop offset=".55" stop-color="#9a9a9a"/><stop offset="1" stop-color="#d6d6d6"/>
+    </linearGradient>
+    <linearGradient id="hGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c0c0c" stop-opacity="0"/><stop offset=".5" stop-color="#a8d91a"/><stop offset="1" stop-color="#0c0c0c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6d6d6" stop-opacity=".6"/><stop offset=".5" stop-color="#a8d91a" stop-opacity=".9"/><stop offset="1" stop-color="#d6d6d6" stop-opacity=".4"/>
+    </linearGradient>
+    <radialGradient id="hGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a8d91a" stop-opacity=".22"/><stop offset=".6" stop-color="#a8d91a" stop-opacity=".05"/><stop offset="1" stop-color="#0c0c0c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d91a" stop-opacity="0"/><stop offset=".5" stop-color="#d6d6d6"/><stop offset="1" stop-color="#a8d91a" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hHex" width="36" height="31.18" patternUnits="userSpaceOnUse">
+      <path d="M18 0 L36 10.39 L36 20.78 L18 31.18 L0 20.78 L0 10.39 Z" fill="none" stroke="#d6d6d6" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="hClip"><rect x="2" y="2" width="896" height="544" rx="16"/></clipPath>
+    <filter id="hNeon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="544" rx="16" fill="url(#hBg)" stroke="url(#hBorder)" stroke-width="2"/>
+  <rect x="10" y="10" width="880" height="528" rx="12" fill="url(#hHex)"/>
+  <ellipse cx="450" cy="215" rx="330" ry="215" fill="url(#hGlow)"/>
+
+  <g clip-path="url(#hClip)">
+    <rect class="scanline" x="2" y="2" width="896" height="2" fill="url(#hGreen)"/>
+    <polygon class="sheenbar" points="0,0 110,0 40,548 -70,548" fill="url(#hSheen)"/>
+    <circle class="pt" cx="354" cy="501" r="2.2" fill="#A8D91A" style="animation-duration:5.3s;animation-delay:2.9s"/>
+<circle class="pt" cx="594" cy="385" r="2.7" fill="#A8D91A" style="animation-duration:10.1s;animation-delay:6.8s"/>
+<circle class="pt" cx="408" cy="510" r="1.8" fill="#A8D91A" style="animation-duration:5.7s;animation-delay:7.1s"/>
+<circle class="pt" cx="369" cy="492" r="1.6" fill="#A8D91A" style="animation-duration:10.2s;animation-delay:0.2s"/>
+<circle class="pt" cx="652" cy="459" r="1.3" fill="#A8D91A" style="animation-duration:7.9s;animation-delay:3.1s"/>
+<circle class="pt" cx="63" cy="513" r="1" fill="#A8D91A" style="animation-duration:7.9s;animation-delay:5.7s"/>
+<circle class="pt" cx="672" cy="421" r="1.2" fill="#A8D91A" style="animation-duration:6s;animation-delay:0.7s"/>
+<circle class="pt" cx="94" cy="496" r="1.3" fill="#A8D91A" style="animation-duration:8.3s;animation-delay:7.5s"/>
+<circle class="pt" cx="760" cy="472" r="1.2" fill="#A8D91A" style="animation-duration:5.4s;animation-delay:4.8s"/>
+<circle class="pt" cx="826" cy="480" r="2" fill="#A8D91A" style="animation-duration:10s;animation-delay:1.2s"/>
+<circle class="pt" cx="223" cy="502" r="2.3" fill="#A8D91A" style="animation-duration:10.5s;animation-delay:4.8s"/>
+<circle class="pt" cx="710" cy="477" r="1.3" fill="#A8D91A" style="animation-duration:9s;animation-delay:2.7s"/>
+<circle class="pt" cx="633" cy="382" r="1.9" fill="#A8D91A" style="animation-duration:5.7s;animation-delay:0.7s"/>
+<circle class="pt" cx="164" cy="494" r="1.5" fill="#A8D91A" style="animation-duration:5.1s;animation-delay:6.5s"/>
+<circle class="pt" cx="510" cy="471" r="2.4" fill="#A8D91A" style="animation-duration:10.6s;animation-delay:1.2s"/>
+<circle class="pt" cx="110" cy="441" r="1.2" fill="#A8D91A" style="animation-duration:10.3s;animation-delay:3.4s"/>
+<circle class="pt" cx="294" cy="433" r="1.3" fill="#A8D91A" style="animation-duration:7s;animation-delay:4s"/>
+<circle class="pt" cx="776" cy="462" r="1.4" fill="#A8D91A" style="animation-duration:8.4s;animation-delay:2.2s"/>
+
+  </g>
+
+  <!-- corner brackets -->
+  <g class="pulse" fill="none" stroke="#a8d91a" stroke-width="2.5" stroke-linecap="round" filter="url(#hNeon)">
+    <path d="M 30 62 L 30 30 L 62 30"/>
+    <path d="M 870 62 L 870 30 L 838 30"/>
+    <path d="M 30 486 L 30 518 L 62 518"/>
+    <path d="M 870 486 L 870 518 L 838 518"/>
+  </g>
+
+  <!-- top conduit -->
+  <path class="pulse" d="M 250 14 L 350 14 L 364 24 L 536 24 L 550 14 L 650 14" fill="none" stroke="#a8d91a" stroke-width="2.5" filter="url(#hNeon)"/>
+
+  <!-- character -->
+  <g transform="translate(270,14)">
+    
+  <defs>
+    <style>
+      @keyframes doomFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes auraPulse {
+        0%, 100% { opacity: 0.42; transform: scale(0.97); }
+        50% { opacity: 0.82; transform: scale(1.03); }
+      }
+      @keyframes capeSwayL {
+        0%, 100% { transform: skewX(0deg) rotate(0deg); }
+        50% { transform: skewX(-2.4deg) rotate(-1.3deg); }
+      }
+      @keyframes capeSwayR {
+        0%, 100% { transform: skewX(0deg) rotate(0deg); }
+        50% { transform: skewX(2.4deg) rotate(1.3deg); }
+      }
+      @keyframes claspGlow {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      @keyframes sparkFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.45; }
+        50% { transform: translateY(-10px); opacity: 1; }
+      }
+      .cat-body { animation: doomFloat 4.2s ease-in-out infinite; }
+      .aura { transform-origin: 180px 195px; animation: auraPulse 3.6s ease-in-out infinite; }
+      .cape-left { transform-origin: 132px 155px; animation: capeSwayL 4.4s ease-in-out infinite; }
+      .cape-right { transform-origin: 228px 155px; animation: capeSwayR 4.4s ease-in-out infinite; }
+      .clasp-glow { animation: claspGlow 2.4s ease-in-out infinite; }
+      .spark-1 { animation: sparkFloat 3.1s ease-in-out infinite; }
+      .spark-2 { animation: sparkFloat 3.8s ease-in-out infinite 0.9s; }
+    </style>
+
+    <!-- Latverian Green Aura -->
+    <radialGradient id="doomAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a8d91a" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2c5e16" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0c0c0c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Doctor Doom Green Cloak Gradients -->
+    <linearGradient id="cloakMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#356e1a"/>
+      <stop offset="45%" stop-color="#234d11"/>
+      <stop offset="100%" stop-color="#112908"/>
+    </linearGradient>
+
+    <linearGradient id="cloakFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#438722"/>
+      <stop offset="60%" stop-color="#1f440f"/>
+      <stop offset="100%" stop-color="#0d1f06"/>
+    </linearGradient>
+
+    <linearGradient id="hoodInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e1b09"/>
+      <stop offset="100%" stop-color="#18320e"/>
+    </linearGradient>
+
+    <!-- Steel Cloak Clasps -->
+    <linearGradient id="steelClasp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f0f0"/>
+      <stop offset="50%" stop-color="#d6d6d6"/>
+      <stop offset="100%" stop-color="#7c7c7c"/>
+    </linearGradient>
+
+    <!-- Cat Fur & Owl Feather Gradients -->
+    <linearGradient id="tabbyTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a88456"/>
+      <stop offset="60%" stop-color="#c6a678"/>
+      <stop offset="100%" stop-color="#e5d5bc"/>
+    </linearGradient>
+
+    <linearGradient id="whiteFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f3efe9"/>
+      <stop offset="100%" stop-color="#ded6ca"/>
+    </linearGradient>
+
+    <linearGradient id="wingBrown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b653c"/>
+      <stop offset="55%" stop-color="#6b4a28"/>
+      <stop offset="100%" stop-color="#473018"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ambient Green Aura -->
+  <ellipse class="aura" cx="180" cy="195" rx="145" ry="160" fill="url(#doomAura)"/>
+
+  <!-- Floating Arcane Sparks -->
+  <g class="spark-1">
+    <circle cx="62" cy="150" r="3" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="298" cy="210" r="2.5" fill="#a8d91a" filter="url(#glow)"/>
+  </g>
+  <g class="spark-2">
+    <circle cx="292" cy="126" r="3" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="70" cy="245" r="2.2" fill="#a8d91a" filter="url(#glow)"/>
+  </g>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="180" cy="364" rx="88" ry="11" fill="#0c0c0c" opacity="0.42"/>
+
+  <!-- Main Animated Character -->
+  <g class="cat-body">
+    <!-- Flowing Doctor Doom Cloak Wings Behind Character -->
+    <path class="cape-left"
+          d="M 122 148 C 76 174, 52 246, 46 330 C 70 342, 102 342, 130 330 L 146 188 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.5" stroke-width="1.6"/>
+    <path class="cape-right"
+          d="M 238 148 C 284 174, 308 246, 314 330 C 290 342, 258 342, 230 330 L 214 188 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.5" stroke-width="1.6"/>
+
+    <!-- Back Cloak Lining -->
+    <path d="M 118 156 L 242 156 L 252 332 C 212 346, 148 346, 108 332 Z"
+          fill="#112609" stroke="#2d5a16" stroke-width="1.4"/>
+
+    <!-- Cat-Owl Body: Feathered Wings on Sides -->
+    <path d="M 124 176 C 102 206, 98 274, 118 326 C 128 332, 142 324, 144 304 L 142 184 Z"
+          fill="url(#wingBrown)" stroke="#3d2812" stroke-width="1.4"/>
+    <path d="M 236 176 C 258 206, 262 274, 242 326 C 232 332, 218 324, 216 304 L 218 184 Z"
+          fill="url(#wingBrown)" stroke="#3d2812" stroke-width="1.4"/>
+    <!-- Subtle Feather Markings -->
+    <path d="M 114 228 Q 124 234 132 226 M 110 256 Q 122 262 132 254 M 112 284 Q 124 290 134 282"
+          fill="none" stroke="#c8a878" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 246 228 Q 236 234 228 226 M 250 256 Q 238 262 228 254 M 248 284 Q 236 290 226 282"
+          fill="none" stroke="#c8a878" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Fluffy White Cat Chest & Belly -->
+    <ellipse cx="180" cy="252" rx="54" ry="82" fill="url(#whiteFur)"/>
+
+    <!-- Cute Little White Paws -->
+    <ellipse cx="154" cy="336" rx="18" ry="11" fill="#efeae2" stroke="#c9bfb0" stroke-width="1.2"/>
+    <ellipse cx="206" cy="336" rx="18" ry="11" fill="#efeae2" stroke="#c9bfb0" stroke-width="1.2"/>
+    <line x1="148" y1="333" x2="148" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="158" y1="333" x2="158" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="202" y1="333" x2="202" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="212" y1="333" x2="212" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Draped Green Cloak Shoulders Over Cat -->
+    <path d="M 104 156 C 102 184, 114 214, 136 226 L 146 164 Z"
+          fill="url(#cloakFold)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.4"/>
+    <path d="M 256 156 C 258 184, 246 214, 224 226 L 214 164 Z"
+          fill="url(#cloakFold)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.4"/>
+
+    <!-- Signature Doctor Doom Hooded Green Cowl -->
+    <path d="M 180 32 C 122 32, 92 84, 102 158 C 118 172, 242 172, 258 158 C 268 84, 238 32, 180 32 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.75" stroke-width="1.8"/>
+    <!-- Hood Inner Shadow -->
+    <path d="M 180 46 C 134 46, 112 88, 118 152 C 136 164, 224 164, 242 152 C 248 88, 226 46, 180 46 Z"
+          fill="url(#hoodInner)" stroke="#3d7c1e" stroke-width="2"/>
+
+    <!-- Cat Ears Peeking Inside Hood -->
+    <polygon points="128,92 122,50 156,74" fill="#9c784c" stroke="#5e4427" stroke-width="1.4"/>
+    <polygon points="131,85 127,59 149,75" fill="#e6b8b8"/>
+    <polygon points="232,92 238,50 204,74" fill="#9c784c" stroke="#5e4427" stroke-width="1.4"/>
+    <polygon points="229,85 233,59 211,75" fill="#e6b8b8"/>
+
+    <!-- Cat Head -->
+    <ellipse cx="180" cy="116" rx="58" ry="48" fill="url(#tabbyTop)"/>
+    <!-- White Cheek / Muzzle Blaze -->
+    <path d="M 180 96 C 166 96, 158 110, 144 118 C 132 126, 134 154, 180 162 C 226 154, 228 126, 216 118 C 202 110, 194 96, 180 96 Z"
+          fill="url(#whiteFur)"/>
+
+    <!-- Tabby Forehead & Cheek Stripes -->
+    <g stroke="#4a3319" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M 180 72 L 180 86"/>
+      <path d="M 168 74 L 171 88"/>
+      <path d="M 192 74 L 189 88"/>
+      <path d="M 128 112 Q 140 114 146 120"/>
+      <path d="M 126 122 Q 138 124 144 128"/>
+      <path d="M 232 112 Q 220 114 214 120"/>
+      <path d="M 234 122 Q 222 124 216 128"/>
+    </g>
+
+    <!-- Big Expressive Dark Cat Eyes -->
+    <g>
+      <circle cx="154" cy="116" r="14.5" fill="#121212"/>
+      <circle cx="206" cy="116" r="14.5" fill="#121212"/>
+      <!-- Eye Catchlights -->
+      <circle cx="149" cy="111" r="4.5" fill="#ffffff"/>
+      <circle cx="201" cy="111" r="4.5" fill="#ffffff"/>
+      <circle cx="159" cy="122" r="2" fill="#ffffff" opacity="0.7"/>
+      <circle cx="211" cy="122" r="2" fill="#ffffff" opacity="0.7"/>
+    </g>
+
+    <!-- Cute Pink Nose & :3 Cat Mouth -->
+    <polygon points="175,131 185,131 180,137" fill="#e89a9c"/>
+    <path d="M 171 140 Q 175.5 145 180 139 Q 184.5 145 189 140"
+          fill="none" stroke="#6e5644" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Subtle Whiskers -->
+    <g stroke="#b8ab9a" stroke-width="1.2" stroke-linecap="round" opacity="0.8">
+      <line x1="150" y1="136" x2="124" y2="133"/>
+      <line x1="150" y1="141" x2="124" y2="144"/>
+      <line x1="210" y1="136" x2="236" y2="133"/>
+      <line x1="210" y1="141" x2="236" y2="144"/>
+    </g>
+
+    <!-- Doctor Doom Steel & Green Cloak Clasps + Chain -->
+    <path d="M 142 164 Q 180 184 218 164" fill="none" stroke="#d6d6d6" stroke-width="2.6" stroke-dasharray="5 3"/>
+    <circle cx="138" cy="162" r="9" fill="url(#steelClasp)" stroke="#0c0c0c" stroke-width="1.6"/>
+    <circle class="clasp-glow" cx="138" cy="162" r="3.6" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="222" cy="162" r="9" fill="url(#steelClasp)" stroke="#0c0c0c" stroke-width="1.6"/>
+    <circle class="clasp-glow" cx="222" cy="162" r="3.6" fill="#a8d91a" filter="url(#glow)"/>
+  </g>
+
+  </g>
+
+  <!-- name plate -->
+  <text x="450" y="462" text-anchor="middle" font-family="Impact,'Arial Black','Segoe UI',sans-serif" font-size="78" font-weight="900" letter-spacing="9" fill="url(#hSteel)" stroke="#0c0c0c" stroke-width="1.5">NEILJAN DEV</text>
+  <rect class="pulse" x="250" y="478" width="400" height="3.5" rx="1.75" fill="url(#hGreen)" filter="url(#hNeon)"/>
+  <text x="450" y="514" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="7" fill="#a8d91a" opacity=".9">@NEILJAN-DEV</text>
+</svg>

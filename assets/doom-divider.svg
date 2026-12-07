@@ -1,30 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Armor Divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="divider">
   <defs>
     <style>
-      @keyframes corePulse {
-        0%, 100% { transform: scale(0.92); opacity: 0.78; }
-        50% { transform: scale(1.08); opacity: 1; }
-      }
-      @keyframes nodeBlink {
-        0%, 100% { opacity: 0.45; }
-        50% { opacity: 0.95; }
-      }
-      .core-diamond { transform-origin: 450px 12px; animation: corePulse 2.8s ease-in-out infinite; }
-      .side-node { animation: nodeBlink 2.8s ease-in-out infinite; }
+      @keyframes core { 0%,100% { transform: scale(.92); opacity: .8; } 50% { transform: scale(1.1); opacity: 1; } }
+      @keyframes node { 0%,100% { opacity: .4; } 50% { opacity: .95; } }
+      .core { transform-origin: 450px 12px; animation: core 2.8s ease-in-out infinite; }
+      .node { animation: node 2.8s ease-in-out infinite; }
     </style>
-    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0c0c0c" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#d6d6d6" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#a8d91a" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#d6d6d6" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0c0c0c" stop-opacity="0"/>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="880" y2="0">
+      <stop offset="0" stop-color="#0c0c0c" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#d6d6d6" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#a8d91a"/>
+      <stop offset=".8" stop-color="#d6d6d6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#0c0c0c" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#divLine)" stroke-width="2"/>
-  <g class="core-diamond">
-    <polygon points="450,4 462,12 450,20 438,12" fill="#0c0c0c" stroke="#a8d91a" stroke-width="2"/>
-    <circle cx="450" cy="12" r="2.8" fill="#a8d91a"/>
-  </g>
-  <circle class="side-node" cx="416" cy="12" r="2.2" fill="#d6d6d6"/>
-  <circle class="side-node" cx="484" cy="12" r="2.2" fill="#d6d6d6"/>
+  <rect x="20" y="11" width="860" height="2" fill="url(#line)"/>
+  <g class="core"><polygon points="450,4 462,12 450,20 438,12" fill="#0c0c0c" stroke="#a8d91a" stroke-width="2"/><circle cx="450" cy="12" r="2.8" fill="#a8d91a"/></g>
+  <circle class="node" cx="416" cy="12" r="2.2" fill="#d6d6d6"/>
+  <circle class="node" cx="484" cy="12" r="2.2" fill="#d6d6d6"/>
 </svg>

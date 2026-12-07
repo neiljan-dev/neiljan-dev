@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="TECH ARSENAL">
+  <title>TECH ARSENAL</title>
+  <defs>
+    <style>
+      @keyframes dia { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+      .dia { animation: dia 2.6s ease-in-out infinite; }
+    </style>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#d6d6d6"/><stop offset="1" stop-color="#9a9a9a"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d91a" stop-opacity="0"/><stop offset="1" stop-color="#a8d91a" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d91a" stop-opacity=".95"/><stop offset="1" stop-color="#a8d91a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="31" width="244" height="2" fill="url(#fadeL)"/>
+  <rect x="632" y="31" width="244" height="2" fill="url(#fadeR)"/>
+  <rect x="290" y="3" width="320" height="58" rx="8" fill="#0c0c0c" stroke="#a8d91a" stroke-opacity=".55" stroke-width="1.2"/>
+  <polygon class="dia" points="277,27 282,32 277,37 272,32" fill="#0c0c0c" stroke="#a8d91a" stroke-width="1.6"/>
+  <polygon class="dia" points="623,27 628,32 623,37 618,32" fill="#0c0c0c" stroke="#a8d91a" stroke-width="1.6"/>
+  <circle r="2.4" cy="32" fill="#d6d6d6"><animate attributeName="cx" from="24" to="268" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle r="2.4" cy="32" fill="#d6d6d6"><animate attributeName="cx" from="876" to="632" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.2s" repeatCount="indefinite"/></circle>
+  <text x="450" y="42.8" text-anchor="middle" font-family="Impact,'Arial Black','Segoe UI',sans-serif" font-size="30" font-weight="900" letter-spacing="6" fill="url(#steel)">TECH ARSENAL</text>
+</svg>
