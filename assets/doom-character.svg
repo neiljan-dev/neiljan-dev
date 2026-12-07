@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" width="360" height="390" role="img" aria-label="Doctor Doom Character Illustration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" width="360" height="390" role="img" aria-label="Neiljan Dev Cat Mascot in Doctor Doom Cloak">
   <defs>
     <style>
       @keyframes doomFloat {
@@ -6,57 +6,42 @@
         50% { transform: translateY(-9px); }
       }
       @keyframes auraPulse {
-        0%, 100% { opacity: 0.45; transform: scale(0.97); }
-        50% { opacity: 0.85; transform: scale(1.03); }
+        0%, 100% { opacity: 0.42; transform: scale(0.97); }
+        50% { opacity: 0.82; transform: scale(1.03); }
       }
       @keyframes capeSwayL {
         0%, 100% { transform: skewX(0deg) rotate(0deg); }
-        50% { transform: skewX(-2.2deg) rotate(-1.2deg); }
+        50% { transform: skewX(-2.4deg) rotate(-1.3deg); }
       }
       @keyframes capeSwayR {
         0%, 100% { transform: skewX(0deg) rotate(0deg); }
-        50% { transform: skewX(2.2deg) rotate(1.2deg); }
+        50% { transform: skewX(2.4deg) rotate(1.3deg); }
       }
-      @keyframes eyePulse {
-        0%, 100% { opacity: 0.82; }
+      @keyframes claspGlow {
+        0%, 100% { opacity: 0.75; }
         50% { opacity: 1; }
       }
-      @keyframes orbFloat {
-        0%, 100% { transform: translateY(0px) scale(1); }
-        50% { transform: translateY(-6px) scale(1.06); }
+      @keyframes sparkFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.45; }
+        50% { transform: translateY(-10px); opacity: 1; }
       }
-      @keyframes sigilSpin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes sigilSpinRev {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
-      }
-      .doom-body { animation: doomFloat 4.2s ease-in-out infinite; }
+      .cat-body { animation: doomFloat 4.2s ease-in-out infinite; }
       .aura { transform-origin: 180px 195px; animation: auraPulse 3.6s ease-in-out infinite; }
-      .cape-left { transform-origin: 130px 145px; animation: capeSwayL 4.6s ease-in-out infinite; }
-      .cape-right { transform-origin: 230px 145px; animation: capeSwayR 4.6s ease-in-out infinite; }
-      .doom-eyes { animation: eyePulse 2.2s ease-in-out infinite; }
-      .orb-group { animation: orbFloat 3s ease-in-out infinite; }
-      .sigil-cw { transform-origin: 0px 0px; animation: sigilSpin 12s linear infinite; }
-      .sigil-ccw { transform-origin: 0px 0px; animation: sigilSpinRev 8s linear infinite; }
+      .cape-left { transform-origin: 132px 155px; animation: capeSwayL 4.4s ease-in-out infinite; }
+      .cape-right { transform-origin: 228px 155px; animation: capeSwayR 4.4s ease-in-out infinite; }
+      .clasp-glow { animation: claspGlow 2.4s ease-in-out infinite; }
+      .spark-1 { animation: sparkFloat 3.1s ease-in-out infinite; }
+      .spark-2 { animation: sparkFloat 3.8s ease-in-out infinite 0.9s; }
     </style>
 
-    <!-- Aura & Glow -->
+    <!-- Latverian Green Aura -->
     <radialGradient id="doomAura" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#a8d91a" stop-opacity="0.34"/>
       <stop offset="55%" stop-color="#2c5e16" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0c0c0c" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="orbGrad" cx="40%" cy="35%" r="60%">
-      <stop offset="0%" stop-color="#eaff9c"/>
-      <stop offset="45%" stop-color="#a8d91a"/>
-      <stop offset="100%" stop-color="#2b5915"/>
-    </radialGradient>
-
-    <!-- Signature Green Cloak Gradients -->
+    <!-- Doctor Doom Green Cloak Gradients -->
     <linearGradient id="cloakMain" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#356e1a"/>
       <stop offset="45%" stop-color="#234d11"/>
@@ -70,32 +55,38 @@
     </linearGradient>
 
     <linearGradient id="hoodInner" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#080c06"/>
-      <stop offset="100%" stop-color="#13240b"/>
+      <stop offset="0%" stop-color="#0e1b09"/>
+      <stop offset="100%" stop-color="#18320e"/>
     </linearGradient>
 
-    <!-- Brushed Steel Armor Gradients -->
-    <linearGradient id="armorLight" x1="0%" y1="0%" x2="100%" y2="100%">
+    <!-- Steel Cloak Clasps -->
+    <linearGradient id="steelClasp" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f0f0f0"/>
-      <stop offset="45%" stop-color="#d6d6d6"/>
+      <stop offset="50%" stop-color="#d6d6d6"/>
       <stop offset="100%" stop-color="#7c7c7c"/>
     </linearGradient>
 
-    <linearGradient id="armorDark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#4a4a4a"/>
-      <stop offset="50%" stop-color="#262626"/>
-      <stop offset="100%" stop-color="#0c0c0c"/>
+    <!-- Cat Fur & Owl Feather Gradients -->
+    <linearGradient id="tabbyTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a88456"/>
+      <stop offset="60%" stop-color="#c6a678"/>
+      <stop offset="100%" stop-color="#e5d5bc"/>
     </linearGradient>
 
-    <linearGradient id="maskSteel" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ececec"/>
-      <stop offset="40%" stop-color="#d6d6d6"/>
-      <stop offset="75%" stop-color="#8c8c8c"/>
-      <stop offset="100%" stop-color="#b8b8b8"/>
+    <linearGradient id="whiteFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f3efe9"/>
+      <stop offset="100%" stop-color="#ded6ca"/>
+    </linearGradient>
+
+    <linearGradient id="wingBrown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b653c"/>
+      <stop offset="55%" stop-color="#6b4a28"/>
+      <stop offset="100%" stop-color="#473018"/>
     </linearGradient>
 
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -103,121 +94,125 @@
     </filter>
   </defs>
 
-  <!-- Ambient Arcane Aura -->
-  <ellipse class="aura" cx="180" cy="195" rx="150" ry="165" fill="url(#doomAura)"/>
+  <!-- Ambient Green Aura -->
+  <ellipse class="aura" cx="180" cy="195" rx="145" ry="160" fill="url(#doomAura)"/>
+
+  <!-- Floating Arcane Sparks -->
+  <g class="spark-1">
+    <circle cx="62" cy="150" r="3" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="298" cy="210" r="2.5" fill="#a8d91a" filter="url(#glow)"/>
+  </g>
+  <g class="spark-2">
+    <circle cx="292" cy="126" r="3" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="70" cy="245" r="2.2" fill="#a8d91a" filter="url(#glow)"/>
+  </g>
 
   <!-- Ground Shadow -->
-  <ellipse cx="180" cy="364" rx="95" ry="12" fill="#0c0c0c" opacity="0.45"/>
+  <ellipse cx="180" cy="364" rx="88" ry="11" fill="#0c0c0c" opacity="0.42"/>
 
   <!-- Main Animated Character -->
-  <g class="doom-body">
-    <!-- Back / Flowing Cloak Wings -->
+  <g class="cat-body">
+    <!-- Flowing Doctor Doom Cloak Wings Behind Character -->
     <path class="cape-left"
-          d="M 122 140 C 78 165, 52 240, 44 332 C 66 344, 98 346, 128 334 L 146 185 Z"
-          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.5"/>
+          d="M 122 148 C 76 174, 52 246, 46 330 C 70 342, 102 342, 130 330 L 146 188 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.5" stroke-width="1.6"/>
     <path class="cape-right"
-          d="M 238 140 C 282 165, 308 240, 316 332 C 294 344, 262 346, 232 334 L 214 185 Z"
-          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.5"/>
+          d="M 238 148 C 284 174, 308 246, 314 330 C 290 342, 258 342, 230 330 L 214 188 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.5" stroke-width="1.6"/>
 
-    <!-- Inner Cloak Tunic & Draped Folds -->
-    <path d="M 118 156 L 242 156 L 260 342 C 215 358, 145 358, 100 342 Z"
-          fill="#0c0c0c" stroke="#2d5a16" stroke-width="1.5"/>
-    <path d="M 124 162 L 154 162 L 144 344 C 128 343, 114 340, 102 336 Z" fill="url(#cloakFold)"/>
-    <path d="M 236 162 L 206 162 L 216 344 C 232 343, 246 340, 258 336 Z" fill="url(#cloakFold)"/>
+    <!-- Back Cloak Lining -->
+    <path d="M 118 156 L 242 156 L 252 332 C 212 346, 148 346, 108 332 Z"
+          fill="#112609" stroke="#2d5a16" stroke-width="1.4"/>
 
-    <!-- Armored Torso / Chestplate -->
-    <path d="M 134 156 L 226 156 L 218 256 L 180 272 L 142 256 Z"
-          fill="url(#armorDark)" stroke="#d6d6d6" stroke-width="1.8"/>
-    <path d="M 142 166 L 180 184 L 218 166 L 212 230 L 180 248 L 148 230 Z"
-          fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.5"/>
-    <!-- Chest Arcane Core -->
-    <polygon points="180,192 193,205 180,218 167,205" fill="#0c0c0c" stroke="#a8d91a" stroke-width="2" filter="url(#glow)"/>
-    <circle cx="180" cy="205" r="4.5" fill="#a8d91a"/>
+    <!-- Cat-Owl Body: Feathered Wings on Sides -->
+    <path d="M 124 176 C 102 206, 98 274, 118 326 C 128 332, 142 324, 144 304 L 142 184 Z"
+          fill="url(#wingBrown)" stroke="#3d2812" stroke-width="1.4"/>
+    <path d="M 236 176 C 258 206, 262 274, 242 326 C 232 332, 218 324, 216 304 L 218 184 Z"
+          fill="url(#wingBrown)" stroke="#3d2812" stroke-width="1.4"/>
+    <!-- Subtle Feather Markings -->
+    <path d="M 114 228 Q 124 234 132 226 M 110 256 Q 122 262 132 254 M 112 284 Q 124 290 134 282"
+          fill="none" stroke="#c8a878" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 246 228 Q 236 234 228 226 M 250 256 Q 238 262 228 254 M 248 284 Q 236 290 226 282"
+          fill="none" stroke="#c8a878" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
 
-    <!-- Armored Belt & Buckle -->
-    <rect x="139" y="254" width="82" height="16" rx="3" fill="#181818" stroke="#d6d6d6" stroke-width="1.5"/>
-    <rect x="169" y="251" width="22" height="22" rx="4" fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.5"/>
-    <circle cx="180" cy="262" r="4" fill="#a8d91a"/>
+    <!-- Fluffy White Cat Chest & Belly -->
+    <ellipse cx="180" cy="252" rx="54" ry="82" fill="url(#whiteFur)"/>
+    <path d="M 134 218 C 132 276, 144 330, 180 334 C 216 330, 228 276, 226 218"
+          fill="url(#whiteFur)"/>
 
-    <!-- Green Tunic Skirt Over Armor -->
-    <path d="M 142 270 L 218 270 L 228 342 C 198 352, 162 352, 132 342 Z"
-          fill="url(#cloakFold)" stroke="#a8d91a" stroke-opacity="0.5" stroke-width="1.4"/>
-    <line x1="180" y1="270" x2="180" y2="348" stroke="#0c0c0c" stroke-width="1.8" opacity="0.6"/>
+    <!-- Cute Little White Paws -->
+    <ellipse cx="154" cy="336" rx="18" ry="11" fill="#efeae2" stroke="#c9bfb0" stroke-width="1.2"/>
+    <ellipse cx="206" cy="336" rx="18" ry="11" fill="#efeae2" stroke="#c9bfb0" stroke-width="1.2"/>
+    <line x1="148" y1="333" x2="148" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="158" y1="333" x2="158" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="202" y1="333" x2="202" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="212" y1="333" x2="212" y2="342" stroke="#c2b7a7" stroke-width="1.2" stroke-linecap="round"/>
 
-    <!-- Left & Right Layered Pauldrons (Shoulder Armor) -->
-    <path d="M 102 152 C 102 132, 128 124, 148 136 L 142 168 L 106 168 Z"
-          fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.8"/>
-    <path d="M 258 152 C 258 132, 232 124, 212 136 L 218 168 L 254 168 Z"
-          fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.8"/>
+    <!-- Draped Green Cloak Shoulders Over Cat -->
+    <path d="M 104 156 C 102 184, 114 214, 136 226 L 146 164 Z"
+          fill="url(#cloakFold)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.4"/>
+    <path d="M 256 156 C 258 184, 246 214, 224 226 L 214 164 Z"
+          fill="url(#cloakFold)" stroke="#a8d91a" stroke-opacity="0.45" stroke-width="1.4"/>
 
-    <!-- Cloak Clasps & Chain -->
-    <path d="M 148 152 Q 180 170 212 152" fill="none" stroke="#d6d6d6" stroke-width="2.5" stroke-dasharray="4 3"/>
-    <circle cx="144" cy="150" r="8" fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.6"/>
-    <circle cx="144" cy="150" r="3" fill="#a8d91a"/>
-    <circle cx="216" cy="150" r="8" fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.6"/>
-    <circle cx="216" cy="150" r="3" fill="#a8d91a"/>
+    <!-- Signature Doctor Doom Hooded Green Cowl -->
+    <path d="M 180 32 C 122 32, 92 84, 102 158 C 118 172, 242 172, 258 158 C 268 84, 238 32, 180 32 Z"
+          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.75" stroke-width="1.8"/>
+    <!-- Hood Inner Shadow -->
+    <path d="M 180 46 C 134 46, 112 88, 118 152 C 136 164, 224 164, 242 152 C 248 88, 226 46, 180 46 Z"
+          fill="url(#hoodInner)" stroke="#3d7c1e" stroke-width="2"/>
 
-    <!-- Left Arm & Gauntlet (Resting / Guarding) -->
-    <path d="M 106 168 L 90 226 L 114 236 L 128 176 Z"
-          fill="url(#armorDark)" stroke="#d6d6d6" stroke-width="1.5"/>
-    <path d="M 88 224 L 116 234 L 110 264 L 84 254 Z"
-          fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.5"/>
+    <!-- Cat Ears Peeking Inside Hood -->
+    <polygon points="128,92 122,50 156,74" fill="#9c784c" stroke="#5e4427" stroke-width="1.4"/>
+    <polygon points="131,85 127,59 149,75" fill="#e6b8b8"/>
+    <polygon points="232,92 238,50 204,74" fill="#9c784c" stroke="#5e4427" stroke-width="1.4"/>
+    <polygon points="229,85 233,59 211,75" fill="#e6b8b8"/>
 
-    <!-- Right Arm & Raised Gauntlet Holding Arcane-Tech Orb -->
-    <path d="M 254 168 L 274 218 L 252 228 L 234 176 Z"
-          fill="url(#armorDark)" stroke="#d6d6d6" stroke-width="1.5"/>
-    <path d="M 254 222 L 280 212 L 292 238 L 266 248 Z"
-          fill="url(#armorLight)" stroke="#0c0c0c" stroke-width="1.5"/>
+    <!-- Cat Head -->
+    <ellipse cx="180" cy="116" rx="58" ry="48" fill="url(#tabbyTop)"/>
+    <!-- White Cheek / Muzzle Blaze -->
+    <path d="M 180 96 C 166 96, 158 110, 144 118 C 132 126, 134 154, 180 162 C 226 154, 228 126, 216 118 C 202 110, 194 96, 180 96 Z"
+          fill="url(#whiteFur)"/>
 
-    <!-- Floating Arcane-Tech Orb & Rotating Sigil -->
-    <g class="orb-group" transform="translate(288, 178)">
-      <g class="sigil-cw">
-        <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="none" stroke="#a8d91a" stroke-width="1.2" stroke-dasharray="5 3" opacity="0.85"/>
-      </g>
-      <g class="sigil-ccw">
-        <circle cx="0" cy="0" r="19" fill="none" stroke="#d6d6d6" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
-      </g>
-      <circle cx="0" cy="0" r="11" fill="url(#orbGrad)" filter="url(#glow)"/>
+    <!-- Tabby Forehead & Cheek Stripes -->
+    <g stroke="#4a3319" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M 180 72 L 180 86"/>
+      <path d="M 168 74 L 171 88"/>
+      <path d="M 192 74 L 189 88"/>
+      <path d="M 128 112 Q 140 114 146 120"/>
+      <path d="M 126 122 Q 138 124 144 128"/>
+      <path d="M 232 112 Q 220 114 214 120"/>
+      <path d="M 234 122 Q 222 124 216 128"/>
     </g>
 
-    <!-- Signature Hooded Green Cowl -->
-    <path d="M 180 34 C 132 34, 108 76, 114 142 C 130 156, 230 156, 246 142 C 252 76, 228 34, 180 34 Z"
-          fill="url(#cloakMain)" stroke="#a8d91a" stroke-opacity="0.7" stroke-width="1.8"/>
-    <!-- Hood Rim Fold -->
-    <path d="M 180 42 C 142 42, 122 78, 126 136 C 144 146, 216 146, 234 136 C 238 78, 218 42, 180 42 Z"
-          fill="url(#hoodInner)" stroke="#3c7a1d" stroke-width="2"/>
-    <!-- Hood Peak Shadow -->
-    <path d="M 180 34 L 172 52 L 180 48 L 188 52 Z" fill="#13240b"/>
-
-    <!-- Iconic Steel Faceplate Mask -->
-    <g transform="translate(180, 98)">
-      <!-- Mask Silhouette -->
-      <path d="M 0 -40 L 29 -24 L 31 16 L 16 40 L -16 40 L -31 16 L -29 -24 Z"
-            fill="url(#maskSteel)" stroke="#0c0c0c" stroke-width="2"/>
-      <!-- Center Ridge -->
-      <line x1="0" y1="-38" x2="0" y2="8" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.4"/>
-      <!-- Scowling Brow Plate -->
-      <path d="M -27 -12 L -5 -3 L 5 -3 L 27 -12" fill="none" stroke="#0c0c0c" stroke-width="2.4"/>
-      <!-- Dark Eye Sockets -->
-      <polygon points="-24,-8 -6,-1 -8,7 -22,3" fill="#0c0c0c"/>
-      <polygon points="24,-8 6,-1 8,7 22,3" fill="#0c0c0c"/>
-      <!-- Glowing Doom Eyes -->
-      <polygon class="doom-eyes" points="-21,-5 -8,-1 -10,4 -20,1" fill="#a8d91a" filter="url(#glow)"/>
-      <polygon class="doom-eyes" points="21,-5 8,-1 10,4 20,1" fill="#a8d91a" filter="url(#glow)"/>
-      <!-- Cheekbone Contours -->
-      <line x1="-26" y1="8" x2="-15" y2="14" stroke="#5a5a5a" stroke-width="1.4"/>
-      <line x1="26" y1="8" x2="15" y2="14" stroke="#5a5a5a" stroke-width="1.4"/>
-      <!-- Metallic Mouth Grille -->
-      <rect x="-14" y="14" width="28" height="15" rx="2.5" fill="#141414" stroke="#0c0c0c" stroke-width="1.6"/>
-      <line x1="-8" y1="15" x2="-8" y2="28" stroke="#d6d6d6" stroke-width="1.4"/>
-      <line x1="-2.7" y1="15" x2="-2.7" y2="28" stroke="#d6d6d6" stroke-width="1.4"/>
-      <line x1="2.7" y1="15" x2="2.7" y2="28" stroke="#d6d6d6" stroke-width="1.4"/>
-      <line x1="8" y1="15" x2="8" y2="28" stroke="#d6d6d6" stroke-width="1.4"/>
-      <!-- Mask Rivets -->
-      <circle cx="-21" cy="14" r="1.6" fill="#262626"/>
-      <circle cx="21" cy="14" r="1.6" fill="#262626"/>
-      <circle cx="-16" cy="31" r="1.6" fill="#262626"/>
-      <circle cx="16" cy="31" r="1.6" fill="#262626"/>
+    <!-- Big Expressive Dark Cat Eyes -->
+    <g>
+      <circle cx="154" cy="116" r="14.5" fill="#121212"/>
+      <circle cx="206" cy="116" r="14.5" fill="#121212"/>
+      <!-- Eye Catchlights -->
+      <circle cx="149" cy="111" r="4.5" fill="#ffffff"/>
+      <circle cx="201" cy="111" r="4.5" fill="#ffffff"/>
+      <circle cx="159" cy="122" r="2" fill="#ffffff" opacity="0.7"/>
+      <circle cx="211" cy="122" r="2" fill="#ffffff" opacity="0.7"/>
     </g>
+
+    <!-- Cute Pink Nose & :3 Cat Mouth -->
+    <polygon points="175,131 185,131 180,137" fill="#e89a9c"/>
+    <path d="M 171 140 Q 175.5 145 180 139 Q 184.5 145 189 140"
+          fill="none" stroke="#6e5644" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Subtle Whiskers -->
+    <g stroke="#b8ab9a" stroke-width="1.2" stroke-linecap="round" opacity="0.8">
+      <line x1="150" y1="136" x2="124" y2="133"/>
+      <line x1="150" y1="141" x2="124" y2="144"/>
+      <line x1="210" y1="136" x2="236" y2="133"/>
+      <line x1="210" y1="141" x2="236" y2="144"/>
+    </g>
+
+    <!-- Doctor Doom Steel & Green Cloak Clasps + Chain -->
+    <path d="M 142 164 Q 180 184 218 164" fill="none" stroke="#d6d6d6" stroke-width="2.6" stroke-dasharray="5 3"/>
+    <circle cx="138" cy="162" r="9" fill="url(#steelClasp)" stroke="#0c0c0c" stroke-width="1.6"/>
+    <circle class="clasp-glow" cx="138" cy="162" r="3.6" fill="#a8d91a" filter="url(#glow)"/>
+    <circle cx="222" cy="162" r="9" fill="url(#steelClasp)" stroke="#0c0c0c" stroke-width="1.6"/>
+    <circle class="clasp-glow" cx="222" cy="162" r="3.6" fill="#a8d91a" filter="url(#glow)"/>
   </g>
 </svg>
