@@ -74,6 +74,18 @@
 </div>
 
 <div align="center">
+  <img src="./assets/h-contrib.svg" alt="Chronicle of Doom — GitHub contribution calendar" width="100%" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/neiljan-dev"><img src="./assets/contributions.svg" alt="GitHub contribution calendar for neiljan-dev, updated automatically" width="100%" /></a>
+</div>
+
+<div align="center">
+  <img src="./assets/doom-divider.svg" alt="" width="100%" />
+</div>
+
+<div align="center">
   <img src="./assets/h-connect.svg" alt="Connect" width="100%" />
   <p>
     <!-- Update the LinkedIn URL below with your exact LinkedIn handle if different -->
